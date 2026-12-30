@@ -8,7 +8,7 @@ Two finite searches give necessary conditions.
 * $n>10^{60}$.
 * One of $n,m$ has an exact prime power $p^e$ with $e\ge2$ and $p^e>10^{26}$. There is no size limit on either number in this second test. The primes occurring to exponent one are unrestricted.
 
-Existence remains open here. [Twice.lean](Twice.lean) proves the small-prime, divisibility, and parity lemmas for the search. The enumerations run separately in Python.
+Existence remains open here. [Cohen and te Riele](https://ir.cwi.nl/pub/10355/10355D.pdf) tabulated such numbers through $10^9$ in 1996 and conjectured that multiplier five never occurs. [Twice.lean](Twice.lean) proves the small-prime, divisibility, and parity lemmas for the search. The enumerations run separately in Python.
 
 ## Extending partial divisors
 
